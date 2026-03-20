@@ -15,7 +15,7 @@ Air Canvas tracks your hand movements and allows you to draw when your index fin
 
 ## Requirements
 
-- Python 3.7+
+- Python 
 - OpenCV
 - MediaPipe
 - NumPy
